@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <RuntimeRoot Condition="'$(RuntimeRoot)' == ''">$(MSBuildThisFileDirectory).runtime</RuntimeRoot>
+    <BaseIntermediateOutputPath>$(RuntimeRoot)/build/obj/</BaseIntermediateOutputPath>
+    <MSBuildProjectExtensionsPath>$(RuntimeRoot)/build/obj/</MSBuildProjectExtensionsPath>
+  </PropertyGroup>
+</Project>

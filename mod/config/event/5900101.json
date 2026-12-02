@@ -1,0 +1,48 @@
+{
+  "id": 5900101,
+  "text": "冥想后的岔路",
+  "is_replay": 0,
+  "auto_start": false,
+  "start_trigger": true,
+  "on": {},
+  "condition": {},
+  "settlement": [
+    {
+      "tips_resource": "",
+      "tips_text": "",
+      "action": {
+        "option": {
+          "id": "5900101_option_1",
+          "text": "做出选择",
+          "icon": "cards/2000001",
+          "items": [
+            {
+              "text": "继续冥想，沉淀心神",
+              "tag": "op1"
+            },
+            {
+              "text": "回到日常，处理俗务",
+              "tag": "op2"
+            }
+          ]
+        },
+        "case:op1": {
+          "prompt": {
+            "id": "5900101_prompt_1",
+            "text": "你闭上双眼，感到心神宁静。",
+            "icon": "cards/2000001"
+          },
+          "event_off": 5900101
+        },
+        "case:op2": {
+          "prompt": {
+            "id": "5900101_prompt_2",
+            "text": "你起身离开了房间，新的一天已经开始。",
+            "icon": "cards/2000001"
+          },
+          "event_off": 5900101
+        }
+      }
+    }
+  ]
+}

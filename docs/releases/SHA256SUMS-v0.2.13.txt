@@ -1,0 +1,2 @@
+5f367c3b2ccc6ddae1ba834199273973b08bd5da5e877f42fb4669a05e50b7b1  SultanEquipment-Windows-x64-AllInOne.zip
+90fc0d279addf7fc0db211588a1d851aed0977f338dd8274e8fa660098c2c51c  SultanEquipment-Windows-x64-PluginOnly.zip

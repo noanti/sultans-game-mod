@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>SultanEquipment</AssemblyName>
+    <Version>0.2.13</Version>
+    <RootNamespace>SultanEquipment</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RuntimeRoot Condition="'$(RuntimeRoot)' == ''">$(MSBuildThisFileDirectory).runtime</RuntimeRoot>
+    <InteropRoot Condition="'$(InteropRoot)' == ''">$(RuntimeRoot)/BepInEx/interop</InteropRoot>
+    <PlatformTarget Condition="'$(WindowsBuild)' == 'true'">x64</PlatformTarget>
+    <OutputPath>$(RuntimeRoot)/build/bin/</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx.Core" HintPath="$(RuntimeRoot)/BepInEx/core/BepInEx.Core.dll" Private="false" />
+    <Reference Include="BepInEx.Unity.IL2CPP" HintPath="$(RuntimeRoot)/BepInEx/core/BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="Il2CppInterop.Runtime" HintPath="$(RuntimeRoot)/BepInEx/core/Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="MonoMod.RuntimeDetour" HintPath="$(RuntimeRoot)/BepInEx/core/MonoMod.RuntimeDetour.dll" Private="false" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="runtime-patcher/**/*.cs" />
+    <Reference Include="$(InteropRoot)/*.dll" Private="false" />
+  </ItemGroup>
+</Project>

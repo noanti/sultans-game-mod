@@ -1,0 +1,10 @@
+dist/
+.reference/
+__pycache__/
+*.pyc
+.DS_Store
+.runtime/
+bin/
+obj/
+debug/
+.publish/
